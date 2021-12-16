@@ -1,1 +1,2 @@
-Welcome to the GCP-Infrastructure-State-CFT wiki!
+Welcome to the GCP-InfrastructureState wiki!
+
